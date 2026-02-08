@@ -1,0 +1,40 @@
+# THE_X_C
+
+A Conway's Game of Life project implemented in Python with two visualization backends:
+- `pygame` (interactive, optional sound)
+- `matplotlib` (fallback/static window animation)
+
+## Features
+- Toroidal grid evolution (edges wrap)
+- Randomized initial state
+- Adjustable rows, cols, cell size, and FPS
+- Optional sound effects in `pygame` mode
+- Automatic fallback from `pygame` to `matplotlib`
+
+## Requirements
+- Python 3.9+
+- One of:
+  - `pygame`
+  - `matplotlib` + `numpy`
+
+## Run
+```bash
+python game_of_life.py
+```
+
+### Common options
+```bash
+python game_of_life.py --rows 80 --cols 120 --cell-size 8 --fps 15
+python game_of_life.py --backend pygame
+python game_of_life.py --backend matplotlib
+python game_of_life.py --no-sound
+```
+
+## Controls (pygame)
+- `Space`: pause/resume
+- `R`: reshuffle grid
+- `M`: mute/unmute
+- `Esc`: quit
+
+## Project file
+- `game_of_life.py`: simulation logic + rendering backends
